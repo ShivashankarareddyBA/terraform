@@ -14,4 +14,7 @@ variable "ami_id" {
   type        = string
   default     = "ami-087d1c9a513324697"
 }
+variable "azs"{
+    default = ["us-east-1a","us-east-1b", "us-east-1c"]
+}
 
